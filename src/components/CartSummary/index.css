@@ -1,0 +1,40 @@
+/* Write your CSS here */
+.checkout-container {
+  display: flex;
+  flex-direction: column;
+  align-self: flex-end;
+  line-height: 1.5;
+}
+
+.checkout-head {
+  color: #616e7c;
+  font-size: 20px;
+  margin: 0px;
+  font-family: 'Roboto';
+}
+
+.checkout-price {
+  color: #171f46;
+  font-size: 27px;
+  font-family: 'Roboto';
+}
+
+.checkout-items {
+  color: #616e7c;
+  font-size: 15px;
+  font-weight: 500;
+  font-family: 'Roboto';
+}
+
+.checkout-btn {
+  background-color: #0b69ff;
+  background-size: cover;
+  border: none;
+  border-radius: 5px;
+  height: 30px;
+  margin-top: 8px;
+  cursor: pointer;
+  outline: none;
+  color: white;
+  font-family: 'Roboto';
+}
